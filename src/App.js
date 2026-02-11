@@ -1,35 +1,51 @@
-import logo from './logo.svg';
-import './App.css';
-import FunctionComp from './component/FunctionComp';
-import Classcomponent from './component/Classcomponent';
-import StateComponent from './component/StateComponent';
-import ParentComp from './component/ParentComp';
-import MyPureComponent from './component/MyPureComp';
-import MyReactMenuComp from './component/MyReactMenuComp';
-import ClickComponent from './component/ClickComponent';
-import HocComp from './component/HocComp';
-import HoverCounterComp from './component/HoverCounterComp';
+import { useState } from 'react';
+//import './App.css';
+import ClassComp from './components/ClassComp'
+import FunctionComp from './components/FunctionComp';
+import StateComp from './components/StateComp';
+import MethodEventComp from './components/MethodEventComp';
+import CompInc from './components/CompInc';
+// import MyimagesComp from './MyimagesComp'; 
+//import ErroBoundaryComp from './components/ErroBoundaryComp';
+import ClickCountComp from './components/ClassBased/clickCountComp';
+import HoverCountComp from './components/ClassBased/HoverCountComp';
+import CompLifeCycle from './components/ClassBased/CompLifeCycle';
+// import ErroBoundaryComp from './components/ErroBoundaryComp';
+import sum from './testing/Sum';
+
+
+
+
 function App() {
+  // let [first, setfirst] = useState(0)
+  
+
   return (
-    
-    
     <div className="App">
-      <h1> Hi This is Mani Here </h1>
-     {/* <FunctionComp name ="mani" role = "Software Engineer" ></FunctionComp>
-      <Classcomponent id = "4852" sal = "3LPA"></Classcomponent>
-    <StateComponent></StateComponent>  
-    <MethodEventComp></MethodEventComp>
-    <ParentComp name = "Mani"></ParentComp>
-    <MyPureComponent/>
-    <MyReactMenuComp/> */}
-     <HocComp></HocComp>
-     <ClickComponent></ClickComponent>
-     <HoverCounterComp></HoverCounterComp>
-     </div>
+      <div className='navbar'>
+          <ClassComp u="mani" />
+          <FunctionComp uname="tiru" id="3" />
+          <StateComp />
+          <MethodEventComp />
+
+          
+
+        <CompInc /> 
+
+        {/* <MyimagesComp /> */}
+        {/* <ErroBoundaryComp /> */}
+       
+        <ClickCountComp />
+        <HoverCountComp /> 
+        <CompLifeCycle newColor="Green" />
       
-    
- 
+      </div>
+     
+    </div>
   );
 }
 
 export default App;
+
+
+

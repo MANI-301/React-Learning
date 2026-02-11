@@ -1,0 +1,46 @@
+{
+  "product": [
+    {
+      "id": "2",
+      "pname": "Mouse",
+      "pprice": 5000,
+      "pcompany": "DELL"
+    },
+    {
+      "id": "3b37",
+      "pname": "Monitor",
+      "pprice": "15000",
+      "pcompany": "Samsung"
+    },
+    {
+      "id": "3176",
+      "pname": "Keyboard",
+      "pprice": "45564",
+      "pcompany": "dell"
+    },
+    {
+      "id": "06d8",
+      "pname": "RAM",
+      "pprice": "5000",
+      "pcompany": "Samsung"
+    },
+    {
+      "id": "fd4d",
+      "pname": "mobile",
+      "pprice": "54366",
+      "pcompany": "realme"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "uid": "admin@gmail.com",
+      "upassword": "admin@123"
+    },
+    {
+      "id": "2",
+      "uid": "king@gmail.com",
+      "upassword": "king@123"
+    }
+  ]
+}
